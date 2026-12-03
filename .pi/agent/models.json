@@ -25,14 +25,6 @@
           "samplingParams": {
             "service_tier": "fast"
           }
-        },
-        {
-          "id": "gpt-6.1-sol",
-          "reasoning": true,
-          "contextWindow": 300000,
-          "samplingParams": {
-            "service_tier": "fast"
-          }
         }
       ]
     }

@@ -21,14 +21,9 @@ test("uses only supported GPT-6 models", () => {
 	assert.equal(azureModels.providers.azure.models.find((model: { id: string }) => model.id === "gpt-6-luna").samplingParams.service_tier, "fast");
 });
 
-test("enables GPT-6.1-Sol for Azure and Atlas", () => {
-	assert.ok(userSettings.enabledModels.includes("azure/gpt-6.1-sol:medium"));
+test("disables GPT-6.1-Sol for Azure but keeps Atlas enabled", () => {
+	assert.ok(!userSettings.enabledModels.includes("azure/gpt-6.1-sol:medium"));
 	assert.ok(userSettings.enabledModels.includes("atlas/gpt-6.1-sol:medium"));
 	assert.match(atlasSource, /"gpt-6\.1-sol"/);
-
-	const azureModel = azureModels.providers.azure.models.find((model: { id: string }) => model.id === "gpt-6.1-sol");
-	assert.ok(azureModel);
-	assert.equal(azureModel.reasoning, true);
-	assert.equal(azureModel.contextWindow, 300000);
-	assert.equal(azureModel.samplingParams.service_tier, "fast");
+	assert.equal(azureModels.providers.azure.models.some((model: { id: string }) => model.id === "gpt-6.1-sol"), false);
 });
