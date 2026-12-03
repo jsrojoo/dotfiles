@@ -11,9 +11,11 @@
     "azure/gpt-5.6-luna:medium",
     "azure/gpt-5.6-sol:medium",
     "azure/gpt-6-luna:high",
+    "azure/gpt-6.1-sol:medium",
     "atlas/gpt-5.6-sol:medium",
     "atlas/gpt-5.6-luna:medium",
-    "atlas/gpt-6-luna:medium"
+    "atlas/gpt-6-luna:medium",
+    "atlas/gpt-6.1-sol:medium"
   ],
   "hideThinkingBlock": true,
   "extensions": [
