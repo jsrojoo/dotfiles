@@ -3,6 +3,9 @@
     "azure": {
       "baseUrl": "https://dev-atrium-eastus2-1.openai.azure.com/openai/v1",
       "api": "azure-openai-responses",
+      "headers": {
+        "User-Agent": "codex_cli_rs/pi"
+      },
       "apiKey": "$AZURE_DEV_OPENAI_API_KEY",
       "models": [
         {

@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.8.0",
   "theme": "dark",
   "defaultProvider": "azure",
   "defaultModel": "gpt-6-luna",
@@ -27,7 +27,8 @@
     "npm:@narumitw/pi-stamp",
     "npm:speak-like-you-eat",
     "npm:@ff-labs/pi-fff",
-    "npm:pi-subagents"
+    "npm:pi-subagents",
+    "npm:context-mode"
   ],
   "steeringMode": "all",
   "tuiMode": "fullscreen",
@@ -50,7 +51,7 @@
   "transport": "auto",
   "followUpMode": "all",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@narumitw/pi-stamp\",\"scope\":\"user\"}": "0.54.3",
+    "{\"source\":\"npm:@narumitw/pi-stamp\",\"scope\":\"user\"}": "0.54.8",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
   },
   "subagents": {

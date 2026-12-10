@@ -3,16 +3,13 @@ notify = [
   "/Users/josephrojo/.agents/notify.py"
 ]
 
-model = "gpt-6-luna"
+model = "gpt-6.1-sol"
 model_provider = "atlas"
 model_reasoning_effort = "medium"
 model_reasoning_summary = "auto"
 model_verbosity = "low"
-model_supports_reasoning_summaries = true
-
 approval_policy = "on-request"
 sandbox_mode = "danger-full-access"
-disable_response_storage = false
 personality = "pragmatic"
 service_tier = "fast"
 plan_mode_reasoning_effort = "high"
@@ -56,7 +53,7 @@ shell_snapshot = true
 unified_exec = true
 steer = true
 personality = true
-multi_agent = true
+multi_agent_v2 = true
 prevent_idle_sleep = true
 terminal_resize_reflow = true
 
@@ -174,6 +171,15 @@ trust_level = "trusted"
 [projects."/Users/josephrojo/Desktop/Apps"]
 trust_level = "trusted"
 
+[projects."/private/var/folders/5z/y64frs4s7qn8l1_nk6pgqggh0000gn/T/otel-flowai-workspace.rPOXCnwb0u"]
+trust_level = "trusted"
+
+[projects."/Users/josephrojo/poc/flow-otel"]
+trust_level = "trusted"
+
+[projects."/Users/josephrojo/fiserv/aitrium/labs/ai-telemetry-service"]
+trust_level = "trusted"
+
 [notice.model_migrations]
 "gpt-5.3-codex" = "gpt-5.4"
 "gpt-5.6-luna" = "gpt-6-luna"
@@ -237,6 +243,36 @@ trusted_hash = "sha256:5db8c16643f6e63c71f6807e46d67f6133c7ab507a3cc2ecaeea671fc
 
 [hooks.state."agent-harness-tdd@agent-harness:hooks/codex-hooks.json:stop:0:0"]
 trusted_hash = "sha256:c2d9b9eccc87fc4ec86648e254d95e3bb35b18c2e9202f12419f7e393f26ecbf"
+
+[hooks.state."/private/var/folders/5z/y64frs4s7qn8l1_nk6pgqggh0000gn/T/otel-flowai-workspace.rPOXCnwb0u/.codex/config.toml:post_tool_use:0:0"]
+trusted_hash = "sha256:756085ad4ec496d35e8c308dedf1d3654b5d695e34a676f2c47b82f449a1ee40"
+
+[hooks.state."/private/var/folders/5z/y64frs4s7qn8l1_nk6pgqggh0000gn/T/otel-flowai-workspace.rPOXCnwb0u/.codex/config.toml:session_start:0:0"]
+trusted_hash = "sha256:72303dcaacb7a19d595042c1a9afd69dea28ed879bf77fab0fe84046a8f90bf1"
+
+[hooks.state."/private/var/folders/5z/y64frs4s7qn8l1_nk6pgqggh0000gn/T/otel-flowai-workspace.rPOXCnwb0u/.codex/config.toml:session_end:0:0"]
+trusted_hash = "sha256:af3fc07862a318eb7f074efe4504d90f8ff8c0d884ce024b5c75effed2f99820"
+
+[hooks.state."/private/var/folders/5z/y64frs4s7qn8l1_nk6pgqggh0000gn/T/otel-flowai-workspace.rPOXCnwb0u/.codex/config.toml:user_prompt_submit:0:0"]
+trusted_hash = "sha256:f838faed32b4598e202285624ab19c74b6a4ea43632b22226430cf5d477c9a1e"
+
+[hooks.state."/private/var/folders/5z/y64frs4s7qn8l1_nk6pgqggh0000gn/T/otel-flowai-workspace.rPOXCnwb0u/.codex/config.toml:stop:0:0"]
+trusted_hash = "sha256:376bcdbf1bc6d893513b4fd40483622307b4c3c25c1653bad127c3ff325fc534"
+
+[hooks.state."/Users/josephrojo/poc/flow-otel/.codex/config.toml:post_tool_use:0:0"]
+trusted_hash = "sha256:756085ad4ec496d35e8c308dedf1d3654b5d695e34a676f2c47b82f449a1ee40"
+
+[hooks.state."/Users/josephrojo/poc/flow-otel/.codex/config.toml:session_start:0:0"]
+trusted_hash = "sha256:72303dcaacb7a19d595042c1a9afd69dea28ed879bf77fab0fe84046a8f90bf1"
+
+[hooks.state."/Users/josephrojo/poc/flow-otel/.codex/config.toml:session_end:0:0"]
+trusted_hash = "sha256:af3fc07862a318eb7f074efe4504d90f8ff8c0d884ce024b5c75effed2f99820"
+
+[hooks.state."/Users/josephrojo/poc/flow-otel/.codex/config.toml:user_prompt_submit:0:0"]
+trusted_hash = "sha256:f838faed32b4598e202285624ab19c74b6a4ea43632b22226430cf5d477c9a1e"
+
+[hooks.state."/Users/josephrojo/poc/flow-otel/.codex/config.toml:stop:0:0"]
+trusted_hash = "sha256:376bcdbf1bc6d893513b4fd40483622307b4c3c25c1653bad127c3ff325fc534"
 
 [marketplaces.aitrium-dev-workspace-local]
 last_updated = "2026-06-03T19:17:29Z"

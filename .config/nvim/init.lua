@@ -63,7 +63,7 @@ require("tint").setup({
 vim.cmd([[
 colorscheme warlock
 
-let g:fugitive_gitlab_domains = ['https://gitlab.gbsemea-scm-gitlab.aws.fisv.cloud', 'https://gitlab.scm-emea.aws.fisv.cloud/EMEA/GBS/EGPT/applications/apis/document-intelligence-api.git']
+let g:fugitive_gitlab_domains = ['https://gitlab.gbsemea-scm-gitlab.aws.fisv.cloud', 'https://gitlab.scm-emea.aws.fisv.cloud']
 ]])
 
 require("bqf").setup({
